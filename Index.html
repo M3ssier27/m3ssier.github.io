@@ -1,159 +1,358 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Natalia Fuquene</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portafolio de Natalia Fuquene, ingeniera multimedia y profesora de programación con experiencia en Unity, Python y creación de contenidos formativos." data-i18n-content="pageDescription">
+    <meta name="theme-color" content="#15141b">
+    <title data-i18n="pageTitle">Natalia Fuquene | Desarrolladora multimedia</title>
     <link rel="stylesheet" href="Styles.css">
+    <script src="Translations.js" defer></script>
+    <script src="Main.js" defer></script>
 </head>
 <body>
+    <a class="skip-link" href="#inicio" data-i18n="skip">Ir al contenido</a>
 
-    <nav class="p-nav">
-        <a class="active" onclick="goTo('hero',this)">Inicio</a>
-        <a onclick="goTo('proyectos',this)">Proyectos</a>
-        <a onclick="goTo('experiencia',this)">Experiencia</a>
-        <a onclick="goTo('contacto',this)">Contacto</a>
-    </nav>
+    <header class="site-header">
+        <div class="header-inner shell">
+            <a class="brand" href="#inicio" aria-label="Natalia Fuquene, inicio" data-i18n-label="home">
+                <span class="brand-mark" aria-hidden="true">nf<span>.</span></span>
+                <span class="brand-name">Natalia Fuquene</span>
+            </a>
+            <nav class="site-nav" aria-label="Principal" data-i18n-label="mainNavigation">
+                <a href="#sobre-mi" data-i18n="about">Sobre mí</a>
+                <a href="#profesional" data-i18n="professional">Profesional</a>
+                <a href="#personal" data-i18n="personal">Personal</a>
+                <a href="#cv" data-i18n="teaching">Docencia</a>
+                <a href="#contacto" data-i18n="contact">Contacto</a>
+            </nav>
+            <div class="header-actions">
+                <div class="language-switch" data-language-switch role="group" aria-label="Idioma" hidden data-i18n-label="language">
+                    <button type="button" data-language="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+                    <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+                </div>
+                <a class="header-cv" href="CV_Natalia.pdf" download aria-label="Descargar CV en español" data-i18n-label="downloadCvLabel">CV <span aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+        <div class="scroll-progress" aria-hidden="true"></div>
+    </header>
 
-    <div class="wrap">
+    <main id="inicio">
+        <section id="sobre-mi" class="hero shell" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <p class="availability" data-i18n="availability"><span aria-hidden="true"></span>Disponible para nuevas oportunidades</p>
+                <h1 id="hero-title">Natalia<br>Fuquene<span>.</span></h1>
+                <p class="hero-role" data-i18n="role">Desarrolladora multimedia y profesora de programación</p>
+                <p class="hero-intro" data-i18n="intro">He enseñado programación con Python y Unity y guiado proyectos 2D y 3D. También desarrollo videojuegos, simuladores y experiencias de realidad virtual y aumentada.</p>
+                <div class="hero-actions">
+                    <a class="button button-accent" href="#profesional" data-i18n="viewProjects">Ver proyectos <span aria-hidden="true">↘</span></a>
+                    <a class="text-link" href="CV_Natalia.pdf" download data-i18n="downloadCv">Descargar CV <span aria-hidden="true">↓</span></a>
+                </div>
+            </div>
+            <figure class="portrait" aria-label="Retrato de Natalia Fuquene" data-i18n-label="portrait">
+                <div class="portrait-stage">
+                    <div class="portrait-image"><img src="foto.jpeg" alt="Natalia Fuquene" width="720" height="1280" fetchpriority="high"></div>
+                    <span class="portrait-cross portrait-cross-top" aria-hidden="true">+</span>
+                    <span class="portrait-cross portrait-cross-bottom" aria-hidden="true">+</span>
+                </div>
+                <figcaption><span data-i18n="specialties">Especialidades</span><span>Unity <span class="separator">/</span> C# <span class="separator">/</span> XR</span></figcaption>
+            </figure>
+        </section>
 
-        <section id="hero" class="hero">
+        <section id="destacado" class="featured" aria-labelledby="featured-title">
+            <div class="shell featured-inner">
+                <div class="featured-copy" data-reveal>
+                    <p class="section-label" data-i18n="featured">Proyecto destacado</p>
+                    <h2 id="featured-title" data-i18n="simulator">Simulador de conducción<span>.</span></h2>
+                    <p data-i18n="featuredIntro">En SCV1 desarrollo la navegación de los vehículos NPC. Trabajo en cómo eligen sus rutas, reaccionan al tráfico y ajustan la velocidad al acercarse a una señal.</p>
+                    <a class="button button-dark" href="#personal" data-i18n="exploreContribution">Explorar mi aporte <span aria-hidden="true">↘</span></a>
+                </div>
+                <a class="featured-media" href="#personal" data-pointer-media aria-label="Explorar la navegación de NPCs en SCV1" data-reveal data-i18n-label="exploreNavigation">
+                    <img src="media/scv1-npc.jpg" alt="Vehículo NPC en la escena de pruebas de SCV1" width="1600" height="1000" data-i18n-alt="featuredImage">
+                    <span class="media-caption">SCV1 <span aria-hidden="true">/</span> Unity</span>
+                    <span class="media-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+
+        <section id="profesional" class="professional shell section-space" aria-labelledby="professional-title">
+            <header class="section-heading" data-reveal>
+                <p class="section-label" data-i18n="professionalExperience">Experiencia profesional</p>
+                <h2 id="professional-title" data-i18n="professionalProjects">Proyectos<br>profesionales<span>.</span></h2>
+            </header>
+
+            <div class="professional-grid">
+                <details id="el-gansito-dorado" class="project-card project-goose project-with-cover" data-reveal>
+                    <summary>
+                        <img class="project-cover" src="media/ramo-arcade.jpg" alt="" width="1600" height="900" loading="lazy">
+                        <span class="project-type" data-i18n="ramoType">Ramo / Android y WebGL</span>
+                        <span class="project-title" lang="es">El gansito<br>dorado</span>
+                        <span class="project-action" aria-hidden="true"></span>
+                    </summary>
+                    <div class="project-body">
+                        <p data-i18n="ramoIntro">Escape room 3D para Ramo. La historia avanza a lo largo de cinco días en los que el jugador explora, reúne pistas y resuelve acertijos para abrir nuevas zonas.</p>
+                        <h3 data-i18n="contribution">Mi aporte</h3>
+                        <p data-i18n="ramoRole">Me encargué del desarrollo completo del juego en Unity y C#. El diseño visual y el modelado 3D fueron aportes de otras personas del equipo.</p>
+                        <ul class="project-features">
+                            <li data-i18n="ramoProgress">Programé el desbloqueo de puertas y escenas, y el guardado local de la última escena para reanudar la partida.</li>
+                            <li data-i18n="ramoPuzzles">Implementé laberintos, rompecabezas de arrastre, claves numéricas y pruebas de preparación de una receta.</li>
+                            <li data-i18n="ramoDialogs">Integré diálogos y movimientos del Gansito con las cinemáticas y los cambios de escena.</li>
+                            <li data-i18n="ramoControls">Implementé movimiento y cámara con teclado y ratón en escritorio, y controles táctiles en Android.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Tecnologías" data-i18n-label="technologies"><li>Unity</li><li>C#</li><li>Android</li><li>WebGL</li></ul>
+                        <div class="gallery project-gallery" data-gallery role="group" aria-label="Capturas de El gansito dorado" data-i18n-label="ramoGallery">
+                            <h3 data-i18n="unityCaptures">Capturas de Unity</h3>
+                            <figure id="captura-ramo-arcade" class="gallery-frame">
+                                <a href="media/ramo-arcade.jpg" data-enlarge aria-label="Ampliar captura: sala arcade" data-i18n-label="ramoArcadeEnlarge">
+                                    <img src="media/ramo-arcade.jpg" alt="Sala arcade del escape room con luces de neón y una máquina de videojuegos" width="1600" height="900" loading="lazy" data-i18n-alt="ramoArcadeAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="ramoArcadeCaption">Sala arcade del cuarto día del escape room.</figcaption>
+                            </figure>
+                            <figure id="captura-ramo-laberinto" class="gallery-frame">
+                                <a href="media/ramo-laberinto.jpg" data-enlarge aria-label="Ampliar captura: laberinto" data-i18n-label="ramoMazeEnlarge">
+                                    <img src="media/ramo-laberinto.jpg" alt="Panel del laberinto junto a las puertas, con los controles táctiles del juego visibles" width="1600" height="900" loading="lazy" data-i18n-alt="ramoMazeAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="ramoMazeCaption">Laberinto con un panel de acertijos y los controles táctiles.</figcaption>
+                            </figure>
+                            <figure id="captura-ramo-exterior" class="gallery-frame">
+                                <a href="media/ramo-exterior.jpg" data-enlarge aria-label="Ampliar captura: introducción" data-i18n-label="ramoIntroEnlarge">
+                                    <img src="media/ramo-exterior.jpg" alt="Vista aérea del edificio del escape room rodeado de árboles" width="1600" height="900" loading="lazy" data-i18n-alt="ramoIntroAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="ramoIntroCaption">Vista del edificio en la secuencia de introducción.</figcaption>
+                            </figure>
+                            <div class="gallery-controls" hidden aria-label="Seleccionar captura" data-i18n-label="selectCapture">
+                                <button type="button" aria-controls="captura-ramo-arcade" aria-pressed="true" data-i18n="arcade">Sala arcade</button>
+                                <button type="button" aria-controls="captura-ramo-laberinto" aria-pressed="false" data-i18n="maze">Laberinto</button>
+                                <button type="button" aria-controls="captura-ramo-exterior" aria-pressed="false" data-i18n="opening">Introducción</button>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <details id="ventas-a-bordo" class="project-card project-xr project-with-cover" data-reveal>
+                    <summary>
+                        <img class="project-cover" src="media/viva-cabina.jpg" alt="" width="1600" height="1000" loading="lazy">
+                        <span class="project-type">Viva Aerobus / Meta Quest 3</span>
+                        <span class="project-title" data-i18n="vivaTitle">Simulador de<br>ventas a bordo</span>
+                        <span class="project-action" aria-hidden="true"></span>
+                    </summary>
+                    <div class="project-body">
+                        <p data-i18n="vivaIntro">Simulador de capacitación para tripulantes de cabina. En realidad virtual, la persona prepara el carrito, atiende pedidos de pasajeros y practica el cobro y la entrega de productos.</p>
+                        <h3 data-i18n="contribution">Mi aporte</h3>
+                        <p data-i18n="vivaRole">Me encargué del desarrollo en Unity y C#, desde los flujos de capacitación y las interfaces hasta las interacciones con manos y mandos. El modelado 3D y parte del diseño visual estuvieron a cargo de otras personas.</p>
+                        <ul class="project-features">
+                            <li data-i18n="vivaCart">Interacción con el carrito de servicio, sus cajones y los puntos de colocación de productos dentro de la cabina.</li>
+                            <li data-i18n="vivaPassengers">Pasajeros virtuales con pedidos y perfiles de comportamiento que influyen en sus reacciones durante el servicio.</li>
+                            <li data-i18n="vivaTablet">Tableta de ventas con catálogo, carrito, inventario y cobros simulados mediante datáfono, con recibos e historial de ventas.</li>
+                            <li data-i18n="vivaEvaluation">Seguimiento de tareas, evaluación de pedidos por aciertos y errores, y registro de la duración del ejercicio.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Tecnologías" data-i18n-label="technologies"><li>Unity</li><li>C#</li><li>Meta Quest 3</li><li>XR Interaction Toolkit</li></ul>
+                        <div class="gallery project-gallery" data-gallery aria-label="Capturas del simulador de ventas a bordo" data-i18n-label="vivaGallery">
+                            <h3 data-i18n="unityCaptures">Capturas de Unity</h3>
+                            <figure id="captura-viva-cabina" class="gallery-frame">
+                                <a href="media/viva-cabina.jpg" data-enlarge aria-label="Ampliar captura de la cabina" data-i18n-label="vivaCabinEnlarge">
+                                    <img src="media/viva-cabina.jpg" alt="Pasajeros virtuales y carrito en el pasillo de la cabina del simulador" width="1600" height="1000" loading="lazy" data-i18n-alt="vivaCabinAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="vivaCabinCaption">Pasajeros y carrito de servicio en la cabina del simulador.</figcaption>
+                            </figure>
+                            <figure id="captura-viva-servicio" class="gallery-frame">
+                                <a href="media/viva-servicio.jpg" data-enlarge aria-label="Ampliar captura del carrito de servicio" data-i18n-label="vivaCartEnlarge">
+                                    <img src="media/viva-servicio.jpg" alt="Carrito de servicio en la zona de trabajo de la tripulación" width="1600" height="1000" loading="lazy" data-i18n-alt="vivaCartAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="vivaCartCaption">Zona de servicio y preparación del carrito.</figcaption>
+                            </figure>
+                            <figure id="captura-viva-tableta" class="gallery-frame">
+                                <a href="media/viva-tableta.jpg" data-enlarge aria-label="Ampliar captura de la tableta de ventas" data-i18n-label="vivaTabletEnlarge">
+                                    <img src="media/viva-tableta.jpg" alt="Catálogo de productos y pantalla de cobro simulada en la tableta" width="1600" height="1000" loading="lazy" data-i18n-alt="vivaTabletAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="vivaTabletCaption">Catálogo y pantalla de cobro de la tableta de ventas.</figcaption>
+                            </figure>
+                            <div class="gallery-controls" hidden aria-label="Seleccionar captura del simulador" data-i18n-label="vivaSelect">
+                                <button type="button" aria-controls="captura-viva-cabina" aria-pressed="true" data-i18n="cabin">Cabina</button>
+                                <button type="button" aria-controls="captura-viva-servicio" aria-pressed="false" data-i18n="cart">Carrito</button>
+                                <button type="button" aria-controls="captura-viva-tableta" aria-pressed="false" data-i18n="tablet">Tableta</button>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+
+                <details id="aventura-inclusiva" class="project-card project-inclusive project-with-cover" data-reveal>
+                    <summary>
+                        <img class="project-cover" src="media/aventura-busqueda.jpg" alt="" width="1600" height="900" loading="lazy">
+                        <span class="project-type" data-i18n="adventureType">Videojuego 2D / Aprendizaje</span>
+                        <span class="project-title" lang="es">Aventura<br>inclusiva</span>
+                        <span class="project-action" aria-hidden="true"></span>
+                    </summary>
+                    <div class="project-body">
+                        <p data-i18n="adventureIntro">Aventura educativa 2D de seis fases. Las misiones, los diálogos y los cuestionarios exploran temas como la inequidad, la multiculturalidad y la discapacidad.</p>
+                        <h3 data-i18n="contribution">Mi aporte</h3>
+                        <p data-i18n="adventureRole">Me encargué del desarrollo completo del juego en Unity y C#. Algunas piezas de diseño visual fueron aportes de otras personas del equipo.</p>
+                        <ul class="project-features">
+                            <li data-i18n="adventureSave">Implementé la selección persistente de personajes y un guardado local en JSON que recupera la fase, la posición y el puntaje del jugador.</li>
+                            <li data-i18n="adventureInventory">Desarrollé un inventario con objetos recolectables y utilizables, cantidades acumulables y ranuras para reorganizarlos.</li>
+                            <li data-i18n="adventureActivities">Programé diálogos, cuestionarios y minijuegos de búsqueda, clasificación y arrastre conectados con el progreso de las misiones.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Tecnologías" data-i18n-label="technologies"><li>Unity 2D</li><li>C#</li><li>JSON</li></ul>
+                        <div class="gallery project-gallery" data-gallery role="group" aria-label="Capturas de Aventura Inclusiva" data-i18n-label="adventureGallery">
+                            <h3 data-i18n="unityCaptures">Capturas de Unity</h3>
+                            <figure id="captura-aventura-personajes" class="gallery-frame">
+                                <a href="media/aventura-personajes.jpg" data-enlarge aria-label="Ampliar captura: personajes" data-i18n-label="adventureCharactersEnlarge">
+                                    <img src="media/aventura-personajes.jpg" alt="Pantalla de selección con una de las protagonistas de Aventura Inclusiva" width="1600" height="900" loading="lazy" data-i18n-alt="adventureCharactersAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="adventureCharactersCaption">Selección de personaje antes de iniciar la partida.</figcaption>
+                            </figure>
+                            <figure id="captura-aventura-busqueda" class="gallery-frame">
+                                <a href="media/aventura-busqueda.jpg" data-enlarge aria-label="Ampliar captura: búsqueda" data-i18n-label="adventureSearchEnlarge">
+                                    <img src="media/aventura-busqueda.jpg" alt="Actividad 2D con personajes repartidos por un parque y la mochila de viaje visible" width="1600" height="900" loading="lazy" data-i18n-alt="adventureSearchAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="adventureSearchCaption">Actividad de búsqueda visual con la mochila de viaje en pantalla.</figcaption>
+                            </figure>
+                            <figure id="captura-aventura-mapa" class="gallery-frame">
+                                <a href="media/aventura-mapa.jpg" data-enlarge aria-label="Ampliar captura: mapa" data-i18n-label="adventureMapEnlarge">
+                                    <img src="media/aventura-mapa.jpg" alt="Cofre junto a las instrucciones para conseguir el mapa de la travesía" width="1600" height="900" loading="lazy" data-i18n-alt="adventureMapAlt">
+                                    <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                </a>
+                                <figcaption data-i18n="adventureMapCaption">Reto de la primera fase para obtener el mapa de la travesía.</figcaption>
+                            </figure>
+                            <div class="gallery-controls" hidden aria-label="Seleccionar captura" data-i18n-label="selectCapture">
+                                <button type="button" aria-controls="captura-aventura-personajes" aria-pressed="true" data-i18n="characters">Personajes</button>
+                                <button type="button" aria-controls="captura-aventura-busqueda" aria-pressed="false" data-i18n="search">Búsqueda</button>
+                                <button type="button" aria-controls="captura-aventura-mapa" aria-pressed="false" data-i18n="map">Mapa</button>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section id="personal" class="personal" aria-labelledby="personal-title">
+            <div class="shell section-space personal-inner">
+                <header class="section-heading personal-heading" data-reveal>
+                    <div>
+                        <p class="section-label" data-i18n="personalWork">Trabajo personal</p>
+                        <h2 id="personal-title" data-i18n="npcNavigation">Navegación<br>de NPCs<span>.</span></h2>
+                    </div>
+                    <div class="personal-intro">
+                        <p class="project-status" data-i18n="scvStatus"><span aria-hidden="true"></span>SCV1 · En desarrollo</p>
+                        <p data-i18n="scvIntro">Mi aporte al simulador de conducción es la navegación y el comportamiento vial de los vehículos controlados por la simulación.</p>
+                    </div>
+                </header>
+
+                <div class="case-grid">
+                    <div class="gallery" data-gallery data-reveal>
+                        <figure id="captura-npc" class="gallery-frame">
+                            <a href="media/scv1-npc.jpg" data-enlarge>
+                                <img src="media/scv1-npc.jpg" alt="Vehículo NPC en circulación en la escena de pruebas de Unity" width="1600" height="1000" loading="lazy" data-i18n-alt="scvVehicleAlt">
+                                <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                <span class="visually-hidden" data-i18n="scvVehicleEnlarge">Ampliar captura del vehículo NPC</span>
+                            </a>
+                            <figcaption data-i18n="scvVehicleCaption">Escena de pruebas en Unity · Vehículo NPC en circulación</figcaption>
+                        </figure>
+                        <figure id="captura-rutas" class="gallery-frame">
+                            <a href="media/scv1-rutas.jpg" data-enlarge>
+                                <img src="media/scv1-rutas.jpg" alt="Vista aérea de la escena de pruebas con los nodos y las conexiones de navegación resaltados" width="1600" height="1000" loading="lazy" data-i18n-alt="scvRoutesAlt">
+                                <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                <span class="visually-hidden" data-i18n="scvRoutesEnlarge">Ampliar captura de la red de navegación</span>
+                            </a>
+                            <figcaption data-i18n="scvRoutesCaption">Escena de pruebas en Unity · Nodos y conexiones resaltados</figcaption>
+                        </figure>
+                        <figure id="captura-entorno" class="gallery-frame">
+                            <a href="media/scv1-entorno.jpg" data-enlarge>
+                                <img src="media/scv1-entorno.jpg" alt="Vista elevada del entorno urbano de la escena principal de SCV1" width="1600" height="1000" loading="lazy" data-i18n-alt="scvCityAlt">
+                                <span class="gallery-enlarge" aria-hidden="true">↗</span>
+                                <span class="visually-hidden" data-i18n="scvCityEnlarge">Ampliar captura del entorno del simulador</span>
+                            </a>
+                            <figcaption data-i18n="scvCityCaption">Escena principal en Unity · Entorno urbano del simulador</figcaption>
+                        </figure>
+                        <div class="gallery-controls" hidden aria-label="Seleccionar captura" data-i18n-label="selectCapture">
+                            <button type="button" aria-controls="captura-npc" aria-pressed="true" data-i18n="vehicleInMotion">NPC en circulación</button>
+                            <button type="button" aria-controls="captura-rutas" aria-pressed="false" data-i18n="routeNetwork">Red de rutas</button>
+                            <button type="button" aria-controls="captura-entorno" aria-pressed="false" data-i18n="urbanEnvironment">Entorno urbano</button>
+                        </div>
+                    </div>
+                    <div class="case-notes" data-reveal>
+                        <h3 data-i18n="contribution">Mi aporte</h3>
+                        <dl>
+                            <div><dt data-i18n="routes">Rutas e intersecciones</dt><dd data-i18n="routesText">El agente recorre un grafo de nodos conectados. En un cruce puede priorizar el tramo más alineado con su dirección o elegir entre las rutas válidas.</dd></div>
+                            <div><dt data-i18n="perception">Percepción del tráfico</dt><dd data-i18n="perceptionText">El sensor realiza un barrido esférico frontal en Unity para detectar vehículos y señales, y filtra las señales según el sentido de circulación.</dd></div>
+                            <div><dt data-i18n="braking">Dirección, velocidad y frenado</dt><dd data-i18n="brakingText">El controlador ajusta la dirección según el ángulo al nodo objetivo y reduce la velocidad al aproximarse a otros vehículos o señales. La detención ante señales de pare y semáforos en rojo sigue en pruebas.</dd></div>
+                        </dl>
+                        <ul class="tags" aria-label="Tecnologías" data-i18n-label="technologies"><li>Unity</li><li>C#</li><li data-i18n="nodeNavigation">Navegación por nodos</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cv" class="resume shell section-space" aria-labelledby="resume-title">
+            <header class="section-heading" data-reveal>
+                <p class="section-label" data-i18n="cvSection">Currículum</p>
+                <h2 id="resume-title" data-i18n="cvHeading">Docencia y<br>trayectoria<span>.</span></h2>
+                <a class="text-link" href="CV_Natalia.pdf" download data-i18n="cvPdf">Descargar CV en PDF <span aria-hidden="true">↓</span></a>
+            </header>
+            <div class="resume-content" data-reveal>
+                <h3 class="skills-title" data-i18n="teachingContent">Docencia y contenidos formativos</h3>
+                <ol class="timeline">
+                    <li>
+                        <p><time datetime="2026-04" data-i18n="april2026">Abr 2026</time> – <time datetime="2026-10">Oct 2026</time></p>
+                        <div>
+                            <h4 data-i18n="kodlandRole">Profesora de programación · Kodland</h4>
+                            <p data-i18n="kodlandText">Enseñé lógica de programación y desarrollo de videojuegos a estudiantes de 8 a 17 años. Guié proyectos 2D y 3D con Python y Unity, desde ejercicios básicos hasta sistemas de interacción y recompensas.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <p data-i18n="present"><time datetime="2026-02">Feb 2026</time> – presente</p>
+                        <div>
+                            <h4 data-i18n="clubRole">Contenidos formativos y marketing digital · Club Emprendo</h4>
+                            <p data-i18n="clubText">Apoyo la creación de contenidos para cursos de finanzas, diseño, marketing e inteligencia artificial. También colaboro en la planificación de campañas, la producción de piezas multimedia y el seguimiento de métricas.</p>
+                        </div>
+                    </li>
+                </ol>
+                <h3 class="skills-title" data-i18n="developmentEducation">Desarrollo multimedia y formación</h3>
+                <ol class="timeline">
+                    <li><p data-i18n="primeDates">Nov 2024 – Dic 2025</p><div><h4 data-i18n="primeRole">Desarrolladora multimedia · Prime Digital Consulting</h4><p data-i18n="primeText">UI/UX multiplataforma, Meta Quest, Web AR y publicación en Play Store.</p></div></li>
+                    <li><p>May 2024 – Nov 2024</p><div><h4 data-i18n="internshipRole">Pasante de desarrollo · Prime Digital Consulting</h4><p data-i18n="internshipText">Videojuegos 2D en C#, guardado, inventarios y animaciones.</p></div></li>
+                    <li><p>2019 – 2025</p><div><h4 data-i18n="degree">Ingeniería en Multimedia</h4><p data-i18n="degreeText">Universidad Militar Nueva Granada · Reconocimiento a mejores pasantías 2025.</p></div></li>
+                </ol>
+                <h3 class="skills-title" data-i18n="skills">Habilidades técnicas</h3>
+                <ul class="tags">
+                    <li>Unity</li><li>C#</li><li>VR / AR</li><li>Meta Quest</li><li>WebGL</li><li>XR Interaction Toolkit</li>
+                    <li>Python</li><li>HTML / CSS</li><li>JavaScript</li><li>Git</li><li>Figma</li><li>Photoshop</li>
+                    <li>Illustrator</li><li>Autodesk Maya</li><li>Jira</li><li>Visual Studio</li><li data-i18n="englishB2">Inglés B2</li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contacto" class="contact">
+        <div class="shell contact-inner">
             <div>
-                <div class="hero-eyebrow"><span></span>Disponible para nuevas oportunidades</div>
-                <div class="hero-profile">
-                    <div class="hero-avatar">
-                        <img src="foto.jpeg" alt="Natalia Fuquene" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
-                        <div class="hero-avatar-placeholder"><i class="ti ti-user"></i></div>
-                    </div>
-                    <h1>Natalia Fuquene<br><em>Desarrolladora multimedia</em></h1>
-                </div>
-                <p class="hero-sub">Ingeniera en Multimedia con experiencia en Unity, VR/AR y experiencias interactivas multiplataforma. Del prototipo a la Play Store.</p>
-                <div class="hero-btns">
-                    <a href="CV_Natalia.pdf" download class="btn btn-white">
-                    <i class="ti ti-download" aria-hidden="true"></i>Descargar CV</a>
-                    <button class="btn btn-outline" onclick="goTo('proyectos',document.querySelectorAll('.p-nav a')[1])"><i class="ti ti-layout-grid" aria-hidden="true"></i>Proyectos</button>
-                    <button class="btn btn-purple" onclick="goTo('contacto',document.querySelectorAll('.p-nav a')[3])"><i class="ti ti-mail" aria-hidden="true"></i>Contacto</button>
-                </div>
+                <p class="section-label" data-i18n="contact">Contacto</p>
+                <h2 data-i18n="talk">Hablemos<span>.</span></h2>
             </div>
-            <div class="hero-right">
-                <div class="hero-stat"><div class="hero-stat-num">2+</div><div class="hero-stat-label">Años de experiencia en desarrollo multimedia</div></div>
-                <div class="hero-stat"><div class="hero-stat-num">3</div><div class="hero-stat-label">Proyectos publicados en Play Store y Meta Quest</div></div>
-                <div class="hero-stat"><div class="hero-stat-num">VR · AR · 2D · 3D</div><div class="hero-stat-label">Plataformas y modalidades de desarrollo</div></div>
+            <address class="contact-links">
+                <a href="mailto:fuqueneariasnatalia@gmail.com">fuqueneariasnatalia@gmail.com <span aria-hidden="true">↗</span></a>
+                <a href="tel:+573059185676">+57 305 918 5676 <span aria-hidden="true">↗</span></a>
+                <a href="https://www.linkedin.com/in/natafu" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+            </address>
+            <div class="footer-bottom">
+                <span>Natalia Fuquene</span>
+                <a href="#inicio" data-i18n="backToTop">Volver arriba <span aria-hidden="true">↑</span></a>
             </div>
-        </section>
+        </div>
+    </footer>
 
-        <section class="skills-section">
-            <p class="sec-label">Habilidades técnicas</p>
-            <div class="skills-grid">
-                <span class="sk hot">Unity</span><span class="sk hot">C#</span><span class="sk hot">VR / AR</span><span class="sk hot">Meta Quest</span><span class="sk hot">WebGL</span><span class="sk hot">XR Interaction Toolkit</span><span class="sk">Python</span><span class="sk">HTML5 / CSS3</span><span class="sk">JavaScript</span><span class="sk">Git</span><span class="sk">Figma</span><span class="sk">Adobe Photoshop</span><span class="sk">Adobe Illustrator</span><span class="sk">Autodesk Maya</span><span class="sk">Jira</span><span class="sk">Visual Studio</span>
-            </div>
-        </section>
-
-        <section id="proyectos" class="projects-section">
-            <p class="sec-label">Proyectos</p>
-
-            <div class="project-block">
-                <div class="proj-info">
-                    <span class="proj-badge">Android · Puzzle · Unity</span>
-                    <p class="proj-title">El gansito dorado</p>
-                    <p class="proj-desc">Videojuego 3D de acertijos desarrollado individualmente en Unity. Implementa progresión narrativa basada en pistas obtenidas en niveles anteriores, sistemas de guardado local, diálogos interactivos y optimización para Android y WebGL.</p>
-                    <p class="proj-notes">Nota: Las imágenes y videos mostrados son demostraciones de mecánicas y funcionalidades desarrolladas por la autora. Algunos materiales corresponden a versiones adaptadas con fines de portafolio profesional.</p>
-                    <div class="proj-tags"><span class="proj-tag">Unity</span><span class="proj-tag">C#</span><span class="proj-tag">Android</span></div>
-                </div>
-                <div class="carousel" id="car0">
-                    <div class="carousel-track">
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-video" aria-hidden="true"></i></div><p class="slide-label">Video del proyecto</p></div><span class="slide-num">1/3</span></div>
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-photo" aria-hidden="true"></i></div><p class="slide-label">Captura de pantalla</p></div><span class="slide-num">2/3</span></div>
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-photo" aria-hidden="true"></i></div><p class="slide-label">Captura de pantalla</p></div><span class="slide-num">3/3</span></div>
-                    </div>
-                    <button class="car-btn car-prev" onclick="slide('car0',-1)" aria-label="Anterior"><i class="ti ti-chevron-left"></i></button>
-                    <button class="car-btn car-next" onclick="slide('car0',1)" aria-label="Siguiente"><i class="ti ti-chevron-right"></i></button>
-                    <div class="car-dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
-                </div>
-            </div>
-
-            <div class="project-block">
-                <div class="proj-info">
-                    <span class="proj-badge">Meta Quest · XR · Unity</span>
-                    <p class="proj-title">Simulador de ventas a bordo</p>
-                    <p class="proj-desc">Simulador de Ventas a Bordo es una experiencia de realidad virtual desarrollada para Meta Quest 3 enfocada en la capacitación de procesos de atención al cliente y ventas. El simulador incorpora NPCs con preferencias y personalidades únicas que influyen en su comportamiento y tolerancia a errores, además de sistemas de inventario, gestión de pedidos y protocolos operativos que permiten recrear escenarios realistas de venta e interacción con pasajeros.</p>
-                    <p class="proj-notes">Nota: Las imágenes y videos mostrados son demostraciones de mecánicas y funcionalidades desarrolladas por la autora. Algunos materiales corresponden a versiones adaptadas con fines de portafolio profesional.</p>
-                    <div class="proj-tags"><span class="proj-tag">Meta Quest</span><span class="proj-tag">XR Toolkit</span><span class="proj-tag">Unity</span></div>
-                </div>
-                <div class="carousel" id="car1">
-                    <div class="carousel-track">
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-video" aria-hidden="true"></i></div><p class="slide-label">Video del proyecto</p></div><span class="slide-num">1/3</span></div>
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-photo" aria-hidden="true"></i></div><p class="slide-label">Captura de pantalla</p></div><span class="slide-num">2/3</span></div>
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-photo" aria-hidden="true"></i></div><p class="slide-label">Captura de pantalla</p></div><span class="slide-num">3/3</span></div>
-                    </div>
-                    <button class="car-btn car-prev" onclick="slide('car1',-1)" aria-label="Anterior"><i class="ti ti-chevron-left"></i></button>
-                    <button class="car-btn car-next" onclick="slide('car1',1)" aria-label="Siguiente"><i class="ti ti-chevron-right"></i></button>
-                    <div class="car-dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
-                </div>
-            </div>
-
-            <div class="project-block">
-                <div class="proj-info">
-                    <span class="proj-badge">2D · Accesibilidad · Unity</span>
-                    <p class="proj-title">Aventura inclusiva</p>
-                    <p class="proj-desc">Aventura Inclusiva es un videojuego interactivo desarrollado en Unity enfocado en ofrecer una experiencia accesible y adaptable para distintos tipos de jugadores. El proyecto incluye un sistema de selección de personajes, un inventario dinámico y escalable para gestionar objetos utilizables y recolectables, así como mecánicas diseñadas para facilitar la expansión de contenido y la progresión del usuario a lo largo de la experiencia.</p>
-                    <p class="proj-notes">Nota: Las imágenes y videos mostrados son demostraciones de mecánicas y funcionalidades desarrolladas por la autora. Algunos materiales corresponden a versiones adaptadas con fines de portafolio profesional.</p>
-                    <div class="proj-tags"><span class="proj-tag">Unity</span><span class="proj-tag">C#</span><span class="proj-tag">Accesibilidad</span></div>
-                </div>
-                <div class="carousel" id="car2">
-                    <div class="carousel-track">
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-video" aria-hidden="true"></i></div><p class="slide-label">Video del proyecto</p></div><span class="slide-num">1/3</span></div>
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-photo" aria-hidden="true"></i></div><p class="slide-label">Captura de pantalla</p></div><span class="slide-num">2/3</span></div>
-                        <div class="carousel-slide"><div class="slide-placeholder"><div class="slide-icon"><i class="ti ti-photo" aria-hidden="true"></i></div><p class="slide-label">Captura de pantalla</p></div><span class="slide-num">3/3</span></div>
-                    </div>
-                    <button class="car-btn car-prev" onclick="slide('car2',-1)" aria-label="Anterior"><i class="ti ti-chevron-left"></i></button>
-                    <button class="car-btn car-next" onclick="slide('car2',1)" aria-label="Siguiente"><i class="ti ti-chevron-right"></i></button>
-                    <div class="car-dots"><span class="dot active"></span><span class="dot"></span><span class="dot"></span></div>
-                </div>
-            </div>
-
-        </section>
-
-        <section id="experiencia" class="exp-section">
-            <p class="sec-label">Experiencia</p>
-            <div class="exp-item">
-                <span class="exp-date">Abr 2026 – presente</span>
-                <div><p class="exp-role">Profesora de programación</p><p class="exp-co">Kodland</p><p class="exp-desc">Unity y Python para estudiantes de 8–17 años. Supervisión de proyectos 2D/3D.</p></div>
-            </div>
-            <div class="exp-item">
-                <span class="exp-date">Nov 2024 – Dic 2025</span>
-                <div><p class="exp-role">Desarrolladora</p><p class="exp-co">Prime Digital Consulting</p><p class="exp-desc">UI/UX multiplataforma. Meta Quest 2 y 3, Web AR. Publicación en Play Store.</p></div>
-            </div>
-            <div class="exp-item">
-                <span class="exp-date">May 2024 – Nov 2024</span>
-                <div><p class="exp-role">Pasante de desarrollo</p><p class="exp-co">Prime Digital Consulting</p><p class="exp-desc">Videojuegos 2D en C#. Sistemas de guardado, inventarios y animaciones.</p></div>
-            </div>
-            <div class="exp-item">
-                <span class="exp-date">2019 – 2025</span>
-                <div><p class="exp-role">Ingeniería en Multimedia</p><p class="exp-co">Universidad Militar Nueva Granada</p><p class="exp-desc">Reconocimiento a mejores pasantías 2025 · Inglés B2</p></div>
-            </div>
-        </section>
-
-        <section id="contacto" class="contact-section">
-            <p class="sec-label">Contacto</p>
-            <div class="contact-wrap">
-                <div class="contact-card"><i class="ti ti-mail" aria-hidden="true"></i><div><p class="cc-label">Correo</p><p class="cc-val">fuqueneariasnatalia@gmail.com</p></div></div>
-                <div class="contact-card"><i class="ti ti-phone" aria-hidden="true"></i><div><p class="cc-label">Teléfono</p><p class="cc-val">+57 305 918 5676</p></div></div>
-                <a href="https://www.linkedin.com/in/natafu" target="_blank" class="contact-card">
-                <i class="ti ti-brand-linkedin" aria-hidden="true"></i>
-                <div><p class="cc-label">LinkedIn</p><p class="cc-val">Ver perfil</p></div></a>
-                <div class="contact-card"><i class="ti ti-brand-github" aria-hidden="true"></i><div><p class="cc-label">GitHub</p><p class="cc-val">Ver repositorios</p></div></div>
-            </div>
-            <div class="cta-band">
-                <p>¿Lista para crear experiencias interactivas juntos?</p>
-                <button class="btn btn-white" style="margin:0 auto"><i class="ti ti-send" aria-hidden="true"></i>Enviar mensaje</button>
-            </div>
-        </section>
-
-    </div>
-
-    <script src="Main.js"></script>
-
+    <dialog class="lightbox" aria-labelledby="lightbox-caption">
+        <button type="button" class="lightbox-close" aria-label="Cerrar captura" data-i18n-label="closeCapture">×</button>
+        <img alt="">
+        <p id="lightbox-caption"></p>
+    </dialog>
 </body>
 </html>
